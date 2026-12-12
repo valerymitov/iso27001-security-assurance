@@ -23,16 +23,30 @@ The objective is to demonstrate practical skills in security assurance, governan
 | Partially implemented | 13 | 54.2% |
 | Not implemented | 6 | 25.0% |
 | Total assessed | 24 | 100% |
+
+## Security Assurance Dashboard
+
+The dashboard consolidates control assessment results, risk exposure, remediation status and audit evidence validation metrics.
+
+![NordPay Solutions Security Assurance Dashboard](./assurance-dashboard.png)
+
+[Download the Excel Dashboard](./assurance-dashboard.xlsx)
+
+*All metrics represent a simulated baseline assessment and do not constitute verified compliance or certification readiness.*
+
+
 ## Project Deliverables
 
 | Document | Description |
 |---|---|
 | [ISO 27001 Gap Assessment](./iso27001-gap-assessment.md) | Control assessment, findings, recommendations and remediation roadmap |
 | [Information Security Risk Register](./risk-register.xlsx) | 15 risk scenarios, risk scoring, risk ownership and treatment recommendations |
-| [Remediation Tracker](./remediation-tracker.xlsx) | 26 corrective actions, action ownership, deadlines, status tracking, overdue monitoring and closure validation |
-| [Audit Evidence Register](./audit-evidence-register.xlsx) | 31 evidence packages, control mapping, evidence ownership, acceptance criteria and validation workflow |
-| [Statement of Applicability (SoA Extract)](./statement-of-applicability.xlsx) | 24 selected Annex A controls, applicability justification, implementation status and traceability |
-| [EU Regulatory Mapping](./regulatory-mapping.md) | GDPR, NIS2, DORA, CRA and Cybersecurity Act applicability screening, control mapping and incident reporting requirements |
+| [Remediation Tracker](./remediation-tracker.xlsx) | 26 corrective actions, ownership, deadlines, status tracking and closure validation |
+| [Audit Evidence Register](./audit-evidence-register.xlsx) | 31 evidence packages, control mapping, acceptance criteria and validation workflow |
+| [Statement of Applicability (SoA Extract)](./statement-of-applicability.xlsx) | 24 selected Annex A controls, applicability justification and implementation status |
+| [EU Regulatory Mapping](./regulatory-mapping.md) | GDPR, NIS2, DORA, CRA and Cybersecurity Act applicability screening and control mapping |
+| [Security Assurance Dashboard](./assurance-dashboard.xlsx) | Consolidated KPIs, risk reporting, remediation progress and evidence validation metrics |
+
 
 ## Skills Demonstrated
 
