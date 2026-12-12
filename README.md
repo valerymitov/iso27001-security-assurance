@@ -29,6 +29,7 @@ The objective is to demonstrate practical skills in security assurance, governan
 | Document | Description |
 |---|---|
 | [ISO 27001 Gap Assessment](./iso27001-gap-assessment.md) | Control assessment, findings, recommendations and remediation roadmap |
+| [Information Security Risk Register](./risk-register.xlsx) | 15 risk scenarios, quantitative risk scoring, risk ownership and treatment recommendations |
 
 ## Skills Demonstrated
 
@@ -42,7 +43,6 @@ The objective is to demonstrate practical skills in security assurance, governan
 
 ## Planned Enhancements
 
-- Risk Register
 - Remediation Tracker
 - Audit Evidence Register
 - Illustrative Statement of Applicability
