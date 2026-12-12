@@ -23,7 +23,6 @@ The objective is to demonstrate practical skills in security assurance, governan
 | Partially implemented | 13 | 54.2% |
 | Not implemented | 6 | 25.0% |
 | Total assessed | 24 | 100% |
-
 ## Project Deliverables
 
 | Document | Description |
@@ -32,7 +31,8 @@ The objective is to demonstrate practical skills in security assurance, governan
 | [Information Security Risk Register](./risk-register.xlsx) | 15 risk scenarios, risk scoring, risk ownership and treatment recommendations |
 | [Remediation Tracker](./remediation-tracker.xlsx) | 26 corrective actions, action ownership, deadlines, status tracking, overdue monitoring and closure validation |
 | [Audit Evidence Register](./audit-evidence-register.xlsx) | 31 evidence packages, control mapping, evidence ownership, acceptance criteria and validation workflow |
-| [Statement of Applicability (SoA Extract)](./statement-of-applicability.xlsx) | 24 selected Annex A controls, applicability justification, implementation status and traceability to risks, remediation actions and evidence |
+| [Statement of Applicability (SoA Extract)](./statement-of-applicability.xlsx) | 24 selected Annex A controls, applicability justification, implementation status and traceability |
+| [EU Regulatory Mapping](./regulatory-mapping.md) | GDPR, NIS2, DORA, CRA and Cybersecurity Act applicability screening, control mapping and incident reporting requirements |
 
 ## Skills Demonstrated
 
@@ -46,7 +46,6 @@ The objective is to demonstrate practical skills in security assurance, governan
 
 ## Planned Enhancements
 
-- Security Assurance Dashboard
 - DORA applicability analysis
 
 ## Disclaimer
